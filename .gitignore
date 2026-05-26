@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data and generated artifacts
+data/
+input/
+output/
+uploads/
+raw/
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.log
+
+# Legacy merged projects and historical inputs/outputs
+backup/
+
+# Local editor/system files
+.DS_Store
+.vscode/
+.idea/
